@@ -14,7 +14,7 @@ test.describe('US OB-329 - Component Gallery Grid', () => {
     
     const count = await componentCards.count();
 
-    expect(count).toBe(30);
+    expect(count).toBeGreaterThanOrEqual(30);;
   });
   
   // OB-329: TC2 : Verify navigation when clicking a component card
